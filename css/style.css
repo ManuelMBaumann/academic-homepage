@@ -1,0 +1,69 @@
+body {
+  padding-top: 40px; /* 60px to make the container go all the way to the bottom of the topbar */
+}
+
+.jumbotron {
+  margin-top: -20px;
+}
+.bs-docs-sidenav {
+  margin-top: 20px;
+  width: 146px;
+}
+.bs-docs-sidenav.affix {
+  top: 0;
+}
+
+.bs-docs-sidenav {
+  margin-right: 0;
+  margin-top: 60px;
+  top: 0;
+}
+
+.bs-docs-sidenav > li > a {
+  border: 1px solid lightgray;
+  display: block;
+  margin: 0 0 -1px;
+  padding: 18px 14px;
+}
+
+h2 {
+  padding-top: 55px; margin-top: -40px;
+}
+
+.maxw-180 {
+  max-width: 180px;
+}
+.maxw-100 {
+  max-width: 100px;
+}
+
+.maxw-200 {
+width: 95%;
+max-width: 200px;
+}
+
+.smallbtn {
+    -moz-border-bottom-colors: none;
+    -moz-border-left-colors: none;
+    -moz-border-right-colors: none;
+    -moz-border-top-colors: none;
+    background-color: #F5F5F5;
+    background-image: -moz-linear-gradient(center top , #FFFFFF, #E6E6E6);
+    background-repeat: repeat-x;
+    border-color: #E6E6E6 #E6E6E6 #A2A2A2;
+    border-image: none;
+    border-radius: 1px 1px 1px 1px;
+    border-style: solid;
+    border-width: 1px;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 1px 2px rgba(0, 0, 0, 0.05);
+    color: #333333;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 12px;
+    line-height: 20px;
+    margin-bottom: 0;
+    padding: 1px;
+    text-align: center;
+    text-shadow: 0 1px 1px rgba(255, 255, 255, 0.75);
+    vertical-align: middle;
+}

@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="utf-8">
+    <title>Personal Homepage of Manuel Baumann</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link href="starter-template-Dateien/bootstrap.css" rel="stylesheet">
+    <link href="starter-template-Dateien/sidebar.css" rel="stylesheet">
+    <link href="starter-template-Dateien/bootstrap-responsive.css" rel="stylesheet">
+	
+    <script type="text/javascript" src="http://latex.codecogs.com/latexit.js"></script>
+	<script type="text/javascript">
+	LatexIT.add('p',true);
+	</script>
+    
+	<script language="javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+    <script language="javascript" src="js/jquery.tweet.js" type="text/javascript"></script> 
+    <script type='text/javascript'>
+      jQuery(function($){
+        $(".tweet").tweet({
+          username: "TeXtip",
+          join_text: "auto",
+          avatar_size: 32,
+          count: 5,
+          auto_join_text_default: " ",
+          auto_join_text_ed: " ",
+          auto_join_text_ing: " ",
+          auto_join_text_reply: " ",
+          auto_join_text_url: " ",
+          loading_text: "loading tweets..."
+        });
+      });
+    </script>
+    <script type="text/javascript">
+      $(window).scroll(function(){
+        var saraj = document.getElementById('sarajevo').clientHeight; 
+        //console.log(saraj)
+        $("#theFixed").css("top",Math.max(0,saraj-$(this).scrollTop()));
+      });
+    </script>
+    <script type="text/javascript">
+      $(window).ready(function() {
+        window.scrollBy(0,1); 
+        window.scrollBy(0,-1); 
+      });
+		</script>
+		<script>  
+			$(function ()  
+			{ $("#popbib1").popover();  
+			});  
+		</script> 
+		<script>  
+			$(function ()  
+			{ $("#popbib2").popover();  
+			});  
+		</script>
+                <script>  
+                        $(function ()  
+		        { $("#popbib3").popover();  
+		        });  
+                </script> 
+                <script>  
+                        $(function ()  
+		        { $("#popbib4").popover();  
+		        });  
+                </script> 
+                <script>  
+                        $(function ()  
+		        { $("#popbib5").popover();  
+		        });  
+                </script> 
+                <script>  
+                        $(function ()  
+		        { $("#popbib6").popover();  
+		        });  
+                </script> 
+                <script>  
+                        $(function ()  
+		        { $("#popbib7").popover();  
+		        });  
+                </script> 
+                <script>  
+                        $(function ()  
+		        { $("#popbib8").popover();  
+		        });  
+                </script>
+                <script>
+                        $(function ()
+                        { $("#popbib9").popover();
+                        });
+                </script>
+                <script>
+                        $(function ()
+                        { $("#popbib99").popover();
+                        });
+                </script>
+                <script>
+                        $(function ()
+                        { $("#popbib10").popover();
+                        });
+                </script>
+     <link href="css/jquery.tweet.css" media="all" rel="stylesheet" type="text/css"/> 
+    <link href="css/style.css" media="all" rel="stylesheet" type="text/css"/> 
+  </head>
+
+  <body data-spy="scroll" data-target="#sidenav" onLoad="window.scroll(0, 200)">
+    <div class="navbar navbar-inverse navbar-fixed-top">
+      <div class="navbar-inner">
+        <div class="container">
+          <a class="btn btn-navbar collapsed" data-toggle="collapse" data-target=".nav-collapse">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </a>
+          <span class="brand">Manuel Baumann</span>
+          <div style="height: 0px;" class="nav-collapse collapse">
+            <ul class="nav">
+              <li><a href="index.html">Home</a></li>
+              <li class="active"><a href="phd.html">Publications</a></li>
+              <li><a href="conf.html">Conferences</a></li>
+              <li><a href="student.html">PhD project</a></li>
+              <li><a href="things.html">Misc</a></li>
+            </ul>
+          </div><!--/.nav-collapse -->
+        </div>
+      </div>
+    </div>
+    <div class="row-fluid">
+			<div class="span12 hidden-phone">
+        <img id="sarajevo" src="img/background1.jpg" width=100% border="0">
+      </div> 
+
+
+      <!-- Docs nav
+      ================================================== -->
+      <div class="row-fluid">
+        <div id="sidenav" class="span2 bs-docs-sidebar hidden-tablet hidden-phone">
+          <ul id="theFixed" style="position: fixed;" class="nav nav-list bs-docs-sidenav">
+            <li class="active"><a href="#journal"><i class="icon-chevron-right"></i>Journals</a></li>
+            <!--<li><a href="#References"><i class="icon-chevron-right"></i>References</a></li>-->
+            <li><a href="#proceedings"><i class="icon-chevron-right"></i>Proceedings</a></li>
+            <li><a href="#reports"><i class="icon-chevron-right"></i>Reports</a></li>
+            <li><a href="#posters"><i class="icon-chevron-right"></i>Posters</a></li>
+            <li><a href="#talks"><i class="icon-chevron-right"></i>Talks</a></li>
+            <li><a href="#theses"><i class="icon-chevron-right"></i>Theses</a></li>
+            
+            
+          </ul>
+        </div>
+				<div class="span7">
+<!--					<section id="PhD Project">
+					<h2>Fast iterative solution of the time-harmonic elastic wave equation at multiple frequencies</h2>
+					<h5>University Supervisor: Dr. ir. M.B. Van Gijzen</h5> 
+					<h5>SHELL Monitor: Dr. Ren&eacute;-&Eacute;douard Plessix</h5> 
+					
+					<p align="justify">Fast and accurate simulation of wave propagation through an elastic medium is a key component in geophysical exploration. By assuming a time-harmonic wave field and after discretizing the governing equation, the wave can be computed by solving a large complex and indefinite system of linear equations. This time-harmonic elastic wave equation has the same structure as the Helmholtz equation for acoustic wave propagation in the sense that both can be written as $(K + if C -f^2 M)\mathbf{x} = \mathbf{b}$. Here $f$ is the (angular) frequency, $i = \sqrt{-1}$ is the imaginary unit number, $K$, $C$ and $M$ are symmetric and positive definite matrices and the right-hand side vector $\mathbf{b}$ corresponds to a source term. Such systems typically have to be solved at several frequencies and for dozens of right-hand side vectors $\mathbf{b}$. The grid size must be small enough to describe a wave, which results in very large systems for high frequencies (many millions of linear equations) that are hard to solve due to the indefiniteness of the system matrix. The time-harmonic elastic wave equation is even more difficult to solve than the Helmholtz equation since the number of unknowns per grid points is three instead of one, resulting in an even larger system, with a system matrix that is more dense (more non-zeros per row) and more ill-conditioned. My project aims to develop an efficient iterative mehtod for solving the time-harmonic elastic wave equation at multiple frequencies and for multiple source terms. In order to develop this method, algorithms that have been successfully applied for the Helmholtz equation will be generalized for the time-harmonic elastic wave equation. We aim for (nearly) frequency and grid independent convergence so that the solver can be successfully applied to problems at the relevant frequencies for geophysical applications.</p>
+					
+					</section>-->
+
+<!-- 					<section id="OwnPub"> -->
+                                        <section id="journal">
+					<h2>Scientific Publications</h2>
+					<br>
+
+<!--                    <h4> Dissertation </h4>
+                    <ul>
+                    <p>
+                    <li>M. Baumann (2017). <a href ="projects/mmb-dissertation.pdf">Fast Iterative Solution of the Time-Harmonic Elastic Wave Equation at Multiple Frequencies</a>. <i>PhD Thesis</i>. Also available online from the TU Delft <a href="https://repository.tudelft.nl/islandora/object/uuid:b1024bc5-46ad-450e-a3d3-090a166a67a7?collection=research">repository</a> and as <a href="http://www.digitaalproefschrift.nl/ebooks/manuel_baumann/mobile/index.html#p=1">eBook</a>.</li>
+                    </p>
+                    </ul>-->
+
+					<h4>Journal publications</h4>
+					<ul>
+					
+					                                <p>
+                                  <li><img src="img/new.jpg" class="img-polaroid" alt="open access logo" width="35"> V. Yu, R. Otazo, C. Wu, E. Subashi, M. Baumann, P. Koken, M. Doneva, P. Mazurkewitz, D. Shasha, M. Zelefsky, L. Cervino, O. Cohen (2023). <a href="https://www.sciencedirect.com/science/article/abs/pii/S0730725X23000644">Quantitative longitudinal mapping of radiation-treated prostate cancer using MR fingerprinting with radial acquisition and subspace reconstruction</a>. <i>Magnetic Resonance Imaging. <b>101</b>, 25-34.</i></li>
+                                    <a class="smallbtn" href="mailto:m.m.baumannATtudelft.nl?subject=Can%20I%20have%20a%20copy%20of%20[YOWSB23]">Preprint</a>
+                                      <a id="popbib99" class="smallbtn" data-content="@ARTICLE{YOWSB23, 
+                                            <br>title = {Quantitative longitudinal mapping of radiation-treated prostate cancer using MR fingerprinting with radial acquisition and subspace reconstruction},
+                                            <br>author = {V. Yu and R. Otazo and C. Wu and E. Subashi and M. Baumann and P. Koken and M. Doneva and P. Mazurkewitz and D. Shasha and M. Zelefsky and L. Cervino and O. Cohen}, 
+                                          <br> journal = {Magnetic Resonance Imaging.}, 
+                                          <br> year = {2023},
+                                          <br> volumen = {191},
+                                          <br> pages = {25-34},
+                                          <br> doi = {https://doi.org/10.1016/j.mri.2023.03.019}<br>}" rel="popover" >bibtex</a>
+<!--                                           <a class="smallbtn" href="https://arxiv.org/abs/2005.12658">arXiv</a> -->
+                                  </p>
+					
+                                <p>
+                                  <li>T. Ritschel, F. Weiss, M. Baumann, and S. Grundel (2020). <a href="https://www.degruyter.com/view/journals/auto/68/12/article-p1022.xml">Nonlinear model reduction of dynamical power grid models using quadratization and balanced truncation</a>. <i>at - Automatisierungstechnik. <b>68</b>(12), 1022-1034.</i></li>
+                                    <a class="smallbtn" href="mailto:m.m.baumannATtudelft.nl?subject=Can%20I%20have%20a%20copy%20of%20[RWBG20]">Preprint</a>
+                                      <a id="popbib10" class="smallbtn" data-content="@ARTICLE{RWBG20, 
+					  <br>title = {Nonlinear model reduction of dynamical power grid models using quadratization and balanced truncation},
+					  <br>author = {T. Ritschel and F. Weiss and M. Baumann and S. Grundel}, 
+                                          <br> journal = {at - Automatisierungstechnik.}, 
+                                          <br> year = {2020},
+                                          <br> volumen = {68},
+                                          <br> number = {12},
+                                          <br> pages = {1022-1034},
+                                          <br> doi = {10.1515/auto-2020-0070}<br>}" rel="popover" >bibtex</a>
+                                          <a class="smallbtn" href="https://arxiv.org/abs/2005.12658">arXiv</a>
+                                  </p>
+                                  
+					
+                                 <p>
+                                  <li>M. Baumann, S. Grundel, P. Sauerteig, and K. Worthmann (2019). <a href="https://www.degruyter.com/view/j/auto.2019.67.issue-12/auto-2019-0075/auto-2019-0075.xml">Surrogate models in bidirectional optimization of coupled microgrids</a>. <i>at - Automatisierungstechnik. <b>67</b>(12), 1035-1046.</i></li>
+                                    <a class="smallbtn" href="mailto:m.m.baumannATtudelft.nl?subject=Can%20I%20have%20a%20copy%20of%20[BGSW19]">Preprint</a>
+                                      <a id="popbib9" class="smallbtn" data-content="@ARTICLE{BGSW19, 
+					  <br>title = {Surrogate models in bidirectional optimization of coupled microgrids},
+					  <br>author = {M. Baumann and S. Grundel and P. Sauerteig and K. Worthmann}, 
+                                          <br> journal = {at - Automatisierungstechnik.}, 
+                                          <br> year = {2019},
+                                          <br> volumen = {67},
+                                          <br> number = {12},
+                                          <br> pages = {1035-1046},
+                                          <br> doi = {10.1515/auto-2019-0075}<br>}" rel="popover" >bibtex</a>
+                                          <a class="smallbtn" href="https://arxiv.org/abs/1911.04547">arXiv</a>
+                                  </p>
+
+
+                                 <p>                                                            
+                                  <li>M. Baumann, P. Benner, and J. Heiland (2018). <a href="https://epubs.siam.org/doi/abs/10.1137/17M1135281">Space-Time Galerkin POD with Application in Optimal Control of Semilinear Partial Differential Equations</a>. <i>SIAM J. Sci. Comput. <b>40</b>(3), A1611-A1641.</i></li>
+                                    <a class="smallbtn" href="https://arxiv.org/abs/1611.04050">Preprint</a>
+                                      <a id="popbib6" class="smallbtn" data-content="@ARTICLE{BBH18, 
+                                          <br>title = {Space-{T}ime {G}alerkin {POD} with {A}pplication in {O}ptimal {C}ontrol of {S}emilinear {S}emilinear {P}arabolic {P}artial {D}ifferential {E}quations},                                          <br>author = {M. Baumann and P. Benner and J. Heiland}, 
+                                          <br> journal = {SIAM J. Sci. Comput.}, 
+                                          <br> year = {2018},
+                                          <br> volumen = {40},
+                                          <br> number = {3},
+                                          <br> pages = {A1611-A1641},
+                                          <br> doi = {10.1137/17M1135281}<br>}" rel="popover" >bibtex</a>
+                                  </p>      
+
+
+                                  <p>                                                            
+                                 <li>M. Baumann and M. B. van Gijzen (2018). <a href="https://doi.org/10.1016/j.apnum.2018.08.020">An efficient two-level preconditioner for multi-frequency wave propagation problems</a>. <i>Elsevier Appl. Numer. Math. <b>135</b>, 316-332.</i></li>
+                                    <a class="smallbtn" href="mailto:m.m.baumannATtudelft.nl?subject=Can%20I%20have%20a%20copy%20of%20[BG18a]">Preprint</a>
+                                      <a id="popbib8" class="smallbtn" data-content="@ARTICLE{BG18a, 
+                                          <br>title = {An efficient two-level preconditioner for multi-frequency wave propagation problems},
+                                          <br>author = {M. Baumann and M.B. van Gijzen}, 
+                                          <br> journal = {Appl. Numer. Math.}, 
+                                          <br> year = {2018},
+                                          <br> volumen = {135},
+                                          <br> pages = {316--332},
+                                          <br> doi = {10.1016/j.apnum.2018.08.020}<br>}" rel="popover" >bibtex</a> <a href="https://manuelmbaumann.github.io/optimal-tau/" class="smallbtn">Applet</a>
+                                  </p>     
+                                  
+                                        <p>
+                                        <li>M. Baumann and M. B. van Gijzen (2018). <a href="https://www.sciencedirect.com/science/article/pii/S1877750317310852?via%3Dihub">Convergence and complexity study of GMRES variants for solving multi-frequency elastic wave propagation problems</a>. <i>Elsevier J. Comput. Sci., <b>26</b>, 285-293.</i></li>
+                              <a class="smallbtn" href="mailto:m.m.baumannATtudelft.nl?subject=Can%20I%20have%20a%20copy%20of%20[BG18]">Preprint</a>
+                              <a id="popbib7" class="smallbtn" data-content="@ARTICLE{BG18,
+                               <br>title = {Convergence and complexity study of {GMRES} variants for solving multi-frequency elastic wave propagation problems}, 
+                               <br>author = {M. Baumann and M.B. van Gijzen}, 
+                               <br> journal = {J. Comput. Sci.}, 
+                               <br> year = {2018},
+                               <br> volumen = {26},
+                               <br> pages = {285-293},
+                               <br> doi = {10.1016/j.jocs.2018.03.004},
+                               <br> url = {http://www.sciencedirect.com/science/article/pii/S1877750317310852}<br>}" rel="popover" >bibtex</a>
+                    </p>
+                    
+                    					  					
+					
+					
+					                    <p>
+                    <li>M. Baumann, R. Astudillo, Y. Qiu, E. Ang, M. B. van Gijzen, and R.-E. Plessix (2017). <a href="https://link.springer.com/article/10.1007/s10596-017-9667-7">An MSSS-Preconditioned Matrix Equation Approach for the Time-Harmonic Elastic Wave Equation at Multiple Frequencies</a>. <i>Springer Computat. Geosci., <b>22</b>(1):43-61.</i></li>
+                              <a href="https://link.springer.com/article/10.1007/s10596-017-9667-7"><img src="img/OAlogo.png" class="img-polaroid" alt="open access logo" width="55"></a>
+                              <a id="popbib2" class="smallbtn" data-content="@ARTICLE{BAQAGPG17, <br>title = {An {MSSS}-Preconditioned Matrix Equation Approach for the Time-Harmonic Elastic Wave Equation at Multiple Frequencies}, <br>author = {M. Baumann and R. Astudillo and Y. Qiu and E. Ang and M.B. van Gijzen and R.-E. Plessix}, <br> journal = {Computat. Geosci.}, <br> year = {2017}, <br> volume = {22}, <br> pages = {43--61}, <br> number = {1}, <br> doi = {10.1007/s10596-017-9667-7}<br>}" rel="popover" >bibtex</a>
+                    </p>
+
+					
+                                        <p>
+                                        <li>M. Baumann and M. B. van Gijzen (2015). <a href =
+                                        "http://epubs.siam.org/doi/abs/10.1137/140979927">Nested
+                                        Krylov methods for shifted linear systems</a>. <i>SIAM J.
+                                        Sci. Comput., <b>37</b>(5), S90-S112.</i></li>
+<a class="smallbtn" href="mailto:m.m.baumannATtudelft.nl?subject=Can%20I%20have%20a%20copy%20of%20[BG15]">Preprint</a>
+				<a id="popbib5" class="smallbtn" data-content="
+                @ARTICLE{BG15, <br>title = {Nested {K}rylov methods for shifted linear systems}, <br>author = {M. Baumann and M.B. van Gijzen}, <br> journal = {SIAM J. Sci. Comput.}, <br> year = {2015}, <br> volume = {37}, <br> number = {5}, <br> pages = {90-112}, <br> doi = {10.1137/140979927}<br>} 
+					" rel="popover" >bibtex</a>
+					</p>
+					
+					
+
+
+<!--                    <p>
+                    <li>M. Baumann and M. B. van Gijzen (2017). <a href="http://www.sciencedirect.com/science/article/pii/S1877050917306294">Efficient iterative methods for multi-frequency wave propagation problems: A comparison study</a>. <i>Procedia Comput. Sci., Vol. <b>108</b>, pp. 645-654.</i></li>    <a class="smallbtn" href="mailto:m.m.baumannATtudelft.nl?subject=Can%20I%20have%20a%20copy%20of%20[BG17]">Preprint</a>   <a id="popbib1" class="smallbtn" data-content="@ARTICLE{BG17, <br>title = {Efficient iterative methods for multi-frequency wave propagation problems: {A} comparison study}, <br>author = {M. Baumann and M.B. van Gijzen}, <br> journal = {Procedia Comput. Sci.}, <br> year = {2017}, <br> volume = {108}, <br> pages = {645-654}, <br> doi = {10.1016/j.procs.2017.05.088}<br>}" rel="popover" >bibtex</a>
+                                         </p>-->
+
+
+
+                                        </ul>
+                                        
+                                        </section>
+                                        <section id="proceedings">
+                                        <br>
+                                        
+                                        
+                                        <h4>Peer-reviewed conference proceedings</h4>
+					<ul>
+					
+																				                                                            <p>
+                    <li><img src="img/new.jpg" class="img-polaroid" alt="open access logo" width="35"></a> M. Baumann, J. Keupp, P. Mazurkewitz, P. Koken, K. Nehrke, J. Meineke, T. Amthor, and M. Doneva. <a href="https://submissions.mirasmart.com/ISMRM2022/Itinerary/Files/PDFFiles/2593.html">Towards A Clinical Prostate MR Fingerprinting Protocol</a>. Proc. Intl. Soc. Mag. Reson. Med. 30 (2022).</li>   <a class="smallbtn" href="projects/2593-baumann.pdf">Digital Poster</a>  <a class="smallbtn" href="projects/2593-baumann.mp4">Video</a>  </p>
+                    
+                    																				                                                            <p>
+                    <li><img src="img/new.jpg" class="img-polaroid" alt="open access logo" width="35"></a> E. Huaroc, M. Baumann, K. Weiss, T. Amthor, P. Koken, B. Schwaiger, M. Makowski, M. Doneva, and D. Karampinos. <a href="https://submissions.mirasmart.com/ISMRM2022/Itinerary/Files/PDFFiles/4797.html">A versatile framework for chemical species separation in Dixon MR Fingerprinting</a>. Proc. Intl. Soc. Mag. Reson. Med. 30 (2022).</li>      </p>
+                    
+                    																				                                                            <p>
+                    <li><img src="img/new.jpg" class="img-polaroid" alt="open access logo" width="35"></a> V. Yu, O. Cohen, C. Wu, E. Subashi, M. Baumann, P. Koken, M. Doneva, M. Zelefsky, L. Cervino, and R. Otazo. <a href="https://submissions.mirasmart.com/ISMRM2022/Itinerary/Files/PDFFiles/2600.html">Fast distortionless T1-T2 mapping in the prostate using MR fingerprinting with radial acquisition and subspace reconstruction </a>. Proc. Intl. Soc. Mag. Reson. Med. 30 (2022).</li>      </p>
+                    
+                    																				                                                            <p>
+                    <li><img src="img/new.jpg" class="img-polaroid" alt="open access logo" width="35"></a> M. Nagtegaal, C. McGrath, C. Günthner, and M. Baumann. <a href="https://submissions.mirasmart.com/ISMRM2022/Itinerary/Files/PDFFiles/2519.html">Through-plane Motion in Magnetic Resonance Fingerprinting: Simulations and Phantom Experiments</a>. Proc. Intl. Soc. Mag. Reson. Med. 30 (2022).</li>      </p>
+					
+															                                                            <p>
+                    <li>E. Huaroc, D. Weidlich, T. Amthor, P. Koken, M. Baumann, K. Weiss, M. Makowski, B. Schwaiger, M. Doneva, and D. Karampinos. <a href="https://index.mirasmart.com/ISMRM2021/PDFfiles/3846.html">On the effect of fat spectrum complexity in Dixon MR Fingerprinting</a>. Proc. Intl. Soc. Mag. Reson. Med. 29 (2021).</li>      </p>
+					
+										                                                            <p>
+                    <li>T. Aschenbruck, M. Baumann, W. Esterhuizen, B. Filipecki, S. Grundel, C. Helmberg, P. Sauerteig, S. Streif, T.K.S. Ritschel, and K. Worthmann (2021). <i>Optimization and Stabilization of Hierarchical Electrical Networks</i>. To appear in S. Göttlich, M. Herty, and A. Milde (Eds.): Mathematical MSO for Power Engineering and Management, Springer (<a href="https://www.springer.com/gp/book/9783030627317">Mathematical Modeling, Simulation and Optimization</a>, KoMSO e.V.).</li>      </p>
+					
+					                                                            <p>
+                    <li>P. Sauerteig, M. Baumann, J. Dickert, S. Grundel, and K. Worthmann (2021). <i>Reducing transmission losses via reactive power control</i>. To appear in S. Göttlich, M. Herty, and A. Milde (Eds.): Mathematical MSO for Power Engineering and Management, Springer (<a href="https://www.springer.com/gp/book/9783030627317">Mathematical Modeling, Simulation and Optimization</a>, KoMSO e.V.).</li>      </p>
+                                        
+                                                            <p>
+                    <li>M. Baumann and M. B. van Gijzen (2017). <a href="http://www.sciencedirect.com/science/article/pii/S1877050917306294">Efficient iterative methods for multi-frequency wave propagation problems: A comparison study</a>. <i>Procedia Comput. Sci., Vol. <b>108</b>, pp. 645-654.</i></li>    <a class="smallbtn" href="mailto:m.m.baumannATtudelft.nl?subject=Can%20I%20have%20a%20copy%20of%20[BG17]">Preprint</a>   <a id="popbib1" class="smallbtn" data-content="@ARTICLE{BG17, <br>title = {Efficient iterative methods for multi-frequency wave propagation problems: {A} comparison study}, <br>author = {M. Baumann and M.B. van Gijzen}, <br> journal = {Procedia Comput. Sci.}, <br> year = {2017}, <br> volume = {108}, <br> pages = {645-654}, <br> doi = {10.1016/j.procs.2017.05.088}<br>}" rel="popover" >bibtex</a>
+                                         </p>
+                                        
+                                        <p>
+                                        <li>M. Baumann and M.B. van Gijzen (2016). <a href =
+                                        "http://www.earthdoc.org/publication/publicationdetails/?publication=85909">
+                                        A Fast Iterative Solution of the Time-harmonic Wave Equation
+                                        with MSSS-preconditioned IDR(s)</a>. <i> Appeared in:
+                                        Extended abstract for 78th
+                                        EAGE Conference & Exhibition 2016 in Vienna, Austria,
+                                        EarthDoc.</i></li><a class="smallbtn"
+                                        href="projects/WS13 C02.pdf">Preprint</a>
+                                        <a id="popbib3" class="smallbtn"
+                                        data-content="
+                                            @CONFERENCE{BG16, <br>
+                                                Title = {A Fast Iterative Solution of the
+                                                    Time-harmonic Wave Equation
+                                                    with
+                                                    MSSS-preconditioned IDR(s)}, <br>
+                                                Author = {Baumann, Manuel and Van Gijzen, Martin
+                                                    B.}, <br>
+                                                    Booktitle = {Proceedings of 78th
+                                                    EAGE
+                                                    Conference & Exhibition 2016}, <br>
+                                                    Year = {2016}, <br>
+                                                    Doi = {10.3997/2214-4609.201601667} <br>
+                                            }" rel="popover" >bibtex</a>             
+                                        </p>
+
+                    
+                                        <p>
+                                        <li>Baumann, M., Heiland, J., and Schmidt, M. (2015). <a href = "http://link.springer.com/chapter/10.1007/978-3-319-15260-8_21">Discrete Input/Output Maps and their Relation to Proper Orthogonal Decomposition</a>. In: <i>Numerical Algebra, Matrix Theory, Differential-Algebraic Equations and Control Theory. Festschrift in Honor of Volker Mehrmann.</i> Springer International Publishing. pp. 585-608.</li>
+<a class="smallbtn" href="mailto:heilandATmpi-magdeburg.mpg.de?subject=Can%20I%20have%20a%20copy%20of%20[BauHS15]">Preprint</a>
+				<a id="popbib4" class="smallbtn" data-content="
+					@InCollection{BauHS15, <br>Title = {Discrete Input/Output Maps and their Relation to Proper Orthogonal Decomposition}, <br>Author = {Baumann, Manuel and Heiland, Jan and Schmidt, Michael}, <br> Booktitle = {Numerical Algebra, Matrix Theory, Differential-Algebraic Equations and Control Theory},<br> Publisher = {Springer International Publishing},<br> Year = {2015},<br> Editor = {Benner, Peter and Bollhöfer,<br> Matthias and Kressner, Daniel and Mehl, Christian and Stykel, Tatjana}, <br> Pages = {585-608},<br> Doi = {10.1007/978-3-319-15260-8_21}<br>} 
+" rel="popover" >bibtex</a>
+					</p>
+                                        
+                                        
+                                        <p>
+                                        <li>Heiland, J. and Baumann, M. and Walle, A. and Mehrmann, V. and Schäfer, M. (2010). <a href = "projects/drocon10.pdf">	Simulation and Control of Drop Size Distributions in Stirred Liquid/Liquid Systems</a>. In: <i>Proc. 4th International Conference on Population Balance Modelling</i>, September 15-17 2010, Berlin, Germany.</li>
+					</p>
+                                        </ul>
+                                        
+                                        </section>
+                                        
+                                        <section id="reports">
+                                        <br>
+                                        
+					<h4>Technical reports</h4>
+					<ul>
+					<p></p>
+                    <li><img src="img/new.jpg" class="img-polaroid" alt="open access logo" width="35"></a> M. Baumann and M. Doneva (2020). <i> MR Fingerprinting with water-fat separation.</i> Philips Technical Report PR-TN 2020/00257 (company restricted)</li>
+                    <p></p>
+                    <li>M. Baumann, S. Grundel, P. Sauerteig, and K. Worthmann (2019). <a href="https://arxiv.org/abs/1911.04547"> Replacing distributed optimization by surrogate models in coupled microgrids. </a> De Gruyter at-Automatisierungstechnik, Special Issue on <i>Grundlagen vernetzter Systeme.</i> (accepted for publication) <a href=projects/BauGSW-at19.pdf class="smallbtn"> pdf </a> </li><p></p>
+                    <li>M. Baumann and M.B. van Gijzen (2017). <a href="https://www.tudelft.nl/en/eemcs/the-faculty/departments/applied-mathematics/research/reports/"> An Efficient Two-Level Preconditioner for Multi-Frequency Wave Propagation Problems.</a> DIAM Technical Report 17-03, TU Delft <a href=projects/tech_rep4a.pdf class="smallbtn"> pdf </a> <a href="https://github.com/ManuelMBaumann/opt_tau" class="smallbtn"> Code </a>  <a href="https://manuelmbaumann.github.io/optimal-tau/" class="smallbtn"> Applet </a> </li><p></p>
+                <li>M. Baumann, P. Benner, J. Heiland (2016). <a href="https://arxiv.org/abs/1611.04050"> Space-time Galerkin POD with application in optimal control of semi-linear parabolic partial differential equations.</a> arXiv:1611.04050. <a href=projects/genspatimparpod.pdf class="smallbtn"> pdf </a><a href="https://zenodo.org/record/166339#.WCgx1LWVvDd" class="smallbtn"> Code</a></li> <p></p>   
+                    <li>M. Baumann, R. Astudillo, Y. Qiu, E. Ang, M.B. Van Gijzen and R.-E.
+                    Plessix (2016). <a href="http://www.ewi.tudelft.nl/en/the-faculty/departments/applied-mathematics/reports/reports-2016">An MSSS-Preconditioned Matrix Equation Approach for the
+                    Time-Harmonic Elastic Wave Equation at Multiple Frequencies.</a> DIAM Technical
+                Report 16-04, TU Delft. <a href=projects/tech_rep2.pdf class="smallbtn"> pdf </a> <a href = "https://github.com/ManuelMBaumann/elastic_benchmarks" class="smallbtn">Code</a></li>
+                    
+                                        <p></p>
+                                        <li>M. Baumann, M. B. van Gijzen (2014). <a href =
+                                        "http://www.ewi.tudelft.nl/en/the-faculty/departments/applied-mathematics/reports/reports-2014/">
+                                        Nested Krylov methods for shifted linear systems.</a> DIAM
+                                    Technical Report 14-01, TU Delft. <a href=projects/tech_rep1.pdf class="smallbtn"> pdf </a> <a href = "https://bitbucket.org/ManuelMBaumann/nestedkrylov" class="smallbtn">Code</a></li>
+					<p></p>
+                                        </ul>
+                                        
+                                        </section>
+                                        <section id="posters">
+                                        <br>
+                                        
+					<h4>Posters</h4>
+					<ul>
+					<p></p>
+					<li><a href = "projects/group19.pdf">Surrogate Models for Coupled Microgrids,
+</a> presented at <a href="https://www.mpi-magdeburg.mpg.de/3674755/group-retreat-2019">CSC Workshop on "Identification, simulation and control of complex dynamical systems from Data"</a>, May 08-11, 2019, Tegernsee, GER.</li>
+				      <li><a href = "projects/fepset19.pdf">Complexity Reduction for Power Flow Simulations,
+</a> presented at <a href="https://www.hevs.ch/en/minisites/events/future-electric-power-systems-and-the-energy-transition/">International Conference on the Future Electric Power Systems and the Energy Transition</a>, Feb. 03 - Feb. 08, 2019, Champ&eacute;ry, SUI.</li>
+					<li><a href = "projects/precon17_BaQiuVG_poster.pdf">Preconditioning the Elastic Wave Equation in 2D and 3D based on
+Inexact MSSS Matrix Computations</a>, presented at <a href="http://www.cs.ubc.ca/~greif/precon17/">International Conference On Preconditioning Techniques For Scientific And Industrial Applications</a>, Jul. 31 - Aug. 2, 2017, Vancouver, CAN (<a href = "projects/precon17_BaQiuVG_poster.pdf">poster</a>, <a href = "http://www.cs.ubc.ca/~greif/precon17/abstracts/PP_Baumann.pdf">abstract</a>)</li>
+                    <li><a href= "projects/dcse_poster_baumann.pdf">Preconditioning the Time-Harmonic Elastic Wave Equation at Multiple
+                    Frequencies</a>, presented at <a
+                    href="projects/cosse_alumni_stockholm.pdf">COSSE alumni workshop</a>, Nov.
+                    10-12, 2016, Stockholm, Sweden and at <a href="https://www.tudelft.nl/en/research/organisation/thematic-cooperation/research-institutes-tu-delft-institutes/tu-delft-institute-for-computational-science-and-engineering/events/kick-off-dcse-event-entitled-future-computing/">DCSE Kick-Off Meeting</a>, May 23, 2017, TU Delft.
+                    <li><a href = "projects/genpod_poster.pdf">A generalized POD space-time Galerkin scheme for
+parameter dependent dynamical systems</a>, presented at <a href="http://indico.sissa.it/event/4/">MoRePas - Model Reduction of Parametrized Systems</a>, Oct. 13-16, 2015, Trieste, Italy (presenter: <a href = "http://janheiland.de/index.html">Jan Heiland</a>)</li>
+                                        <li><a href = "projects/idr_poster.pdf">A Set of Fortran 90 and Python Routines for Solving Linear Equation with IDR(s)</a>, presented at <a href="https://www.siam.org/meetings/la15/">SIAM Conference on Applied Linear Algebra</a>, Oct. 26-30, 2015, Atlanta, US (<a href = "projects/idr_poster.pdf">poster</a>, <a href = "projects/Baumann_blitz_la15.pdf">blitz</a>)</li>
+					<li><a href = "projects/WSC15_Baumann.pdf">A generalization of the Proper Orthogonal Decomposition method for nonlinear model-order reduction</a>, presented at <a href = "https://wsc.project.cwi.nl/woudschoten/2015/conferentieE.php">40th Woudschoten Conference</a>, Oct. 7-9, 2015, Zeist, The Netherlands (<a href = "projects/WSC15_Baumann.pdf">poster</a>)</li>
+					<li><a href = "projects/Baumann_posterVM60.pdf">Nested Krylov methods for shifted linear systems</a>, presented at <a href = "http://www3.math.tu-berlin.de/multiphysics/VM60//">Numerical Algebra, Matrix Theory, Differential-Algebraic Equations, and Control Theory</a>, May 6-9, 2015, TU Berlin, Berlin, Germany (published at <a href = "https://www.scienceopen.com/document/vid/d5c07267-fff1-4379-86cb-7d59967502a5?12">scienceopen</a>)</li>
+					<li><a href = "projects/posterWSC14.pdf">Nested Krylov methods for shifted linear systems arising in frequency-domain wave simulations</a>, presented at <a href = "http://wsc.project.cwi.nl/woudschoten/2014/conferentieE.php">39th Woudschoten Conference</a>, Oct. 8-10, 2014, Zeist, The Netherlands (<a href = "projects/posterWSC14.pdf">poster</a>, <a href = "projects/woudschoten2.png">my_prize</a>)</li>
+					<li><a href = "projects/posterWSC.pdf">Fast iterative solution of the time-harmonic elastic wave equation at multiple frequencies</a>, presented at <a href = "http://wsc.project.cwi.nl/woudschoten/2013/conferentieE.php">38th Woudschoten Conference</a>, Oct. 2-4, 2013, Zeist, The Netherlands (<a href = "projects/posterWSC.pdf">poster</a>)</li>
+					<p></p>
+                                        </ul> 
+                                        
+                                        </section>
+                                        <section id="talks">
+                                        <br>
+                                        
+					<h4>Selected Talks</h4>
+					<ul>
+					<p></p>
+					<li>12-06-2022: <img src="img/new.jpg" class="img-polaroid" alt="open access logo" width="35"></a> Digital poster presentation at <a href="https://www.ismrm.org/22m/">ISMRM 2022</a>, London, UK (<a href="projects/2593-baumann.pdf">slides</a> and <a href="projects/2593-baumann.mp4">video</a>)</li>
+                    <li>16-11-2020: Participation in <a href="https://sites.google.com/view/commnla/schedule">CommNLA's Industry Day</a> (panel discussion on <a href="https://www.youtube.com/watch?v=yc1Jsrfro68&feature=emb_err_woyt">YouTube</a>)</li>
+					<li>27-02-2019: Talk at <a href="https://www.siam.org/Conferences/CM/Conference/cse19">SIAM CSE 2019</a>, Spokane (WA), US (<a href="projects/siamcse19.pdf">slides</a>)</li>
+					<li>11-09-2018: Talk at <a href="https://alop.uni-trier.de/eucco2018/">EUCCO 2018</a>, U Trier, GER (Presented by P. Benner: <a href="projects/gp-burger.pdf">slides</a>)</li>
+					<li>13-06-2018: Talk at <a href="https://www.mpi-magdeburg.mpg.de/csc/seminars/rg/2018">MPI's Reading Group Seminar</a>, Max-Planck Institute Magdeburg, GER (<a href="projects/reading-ml.pdf">slides</a>)</li>
+                    <li>01-02-2018: Invited talk at <a href="https://www.kth.se/en/sci/institutioner/math/kalender/semna/manuel-baumann-fast-iterative-solution-of-the-time-harmonic-elastic-wave-equation-at-multiple-frequencies-1.790793?date=2018-02-01&length=1&orglength=349&orgdate=2018-01-17">Numerical Analysis Seminar</a>, KTH Stockholm, SWE (<a href="projects/kth-phd-talk.pdf">slides</a>)</li>
+                    <li>10-01-2018: <a href="projects/mmb_defense.pdf">Slides</a> of my introductory talk during my PhD defense</li>
+					<li>01-08-2017: Talk at <a href="http://www.cs.ubc.ca/~greif/precon17/">Preconditioning Conference 2017</a>, Vancouver, CAN (<a href="http://www.cs.ubc.ca/~greif/precon17/abstracts/CP_Krylov_Baumann.pdf">abstract</a>, <a href="projects/precon17_talk.pdf">slides</a>, <a href="https://delft.diskos.nl/bokeh/opt_tau_bokeh">applet</a>)</li>
+					<li>14-06-2017: Talk at <a href="http://www.iccs-meeting.org/iccs2017">International Conference on Computational Science</a>, ETH Zurich, CH (<a href="projects/iccs17_talk.pdf">slides</a>)</li>
+                    <li>19-05-2017: Talk at <a href="https://wsc.project.cwi.nl/spring-symposium/2017-meeting">WSC Spring Meeting</a>, U Antwerp, BEL (<a href="projects/wsc17_baumann.pdf">slides</a>)</li>
+                    <li>31-01-2017: Talk at <a href="http://www.math.tu-berlin.de/arbeitsgruppen/ag_modnumdiff/about_us/parameter/en/">AG ModNumDiff</a>, TU Berlin, GER (<a href="projects/tub_slides.pdf">slides</a>)</li>
+                    <li>17-07-2016: Talk at <a href="http://www.siam.org/meetings/an16/">SIAM Annual Meeting 2016</a>,
+                    Boston, USA (<a href = "projects/siam_an16.pdf">slides</a>)</li>
+					<li>03-06-2016: Talk at <a
+                    href="projects/20160606095828.pdf">EAGE16 - WS13</a>, Vienna,
+                    AU (<a href = "projects/eage16_pic3.pdf">slides</a>, <a href = "projects/vid_new.mp4">movie</a>)</li>
+                    <li>26-10-2015: Talk at <a href="https://www.siam.org/meetings/la15/">SIAM Conference on Applied Linear Algebra</a>, Atlanta, US (<a href = "projects/siam_nla15.pdf">slides</a>)</li>
+					<li>19-06-2015: Talk at <a href="http://www.win.tue.nl/precon2015/index.html">Preconditioning Conference 2015</a>, TU Eindhoven, NL (<a href = "projects/precon15.pdf">slides</a>)</li>
+					<li>25-09-2014: Talk at the mini-workshop on shifted linear systems at the <a href="http://www-ai.math.uni-wuppertal.de/~frommer/">University of Wuppertal</a>, Wuppertal, GER (<a href = "projects/Wuppertal_talk_Manuel.pdf">slides</a>, <a href = "projects/2layers_absU.avi">movie</a>)</li>
+					<li>03-09-2014: Talk at the <a href = "http://www.ima.org.uk/conferences/conferences_calendar/4th_ima_conference_on_numerical_linear_algebra_and_optimisation.cfm.html">4th IMA Conference on Numerical Linear Algebra and Optimisation</a>, Birmingham, UK (<a href = "projects/Baumann_Gijzen_IMA14.pdf">abstract</a>, <a href = "projects/imaNAOpt14.pdf">slides</a>)</li> 
+					<p></p>
+					</ul>
+					
+                                        </section>
+                                        
+                                        <section id="theses">
+					<br>
+					
+					
+                                        <h4> Theses </h4>
+                    <ul>
+                    <p>
+                    <li>M. Baumann (2018). <a href ="projects/mmb-dissertation.pdf">Fast Iterative Solution of the Time-Harmonic Elastic Wave Equation at Multiple Frequencies</a>. <i>PhD Thesis, Delft University of Technology</i>. Also available online from the TU Delft <a href="https://repository.tudelft.nl/islandora/object/uuid:b1024bc5-46ad-450e-a3d3-090a166a67a7?collection=research">repository</a> and as <a href="http://www.digitaalproefschrift.nl/ebooks/manuel_baumann/mobile/index.html#p=1">eBook</a>.</li>
+                    </p>
+                    </ul>
+                    
+                    <ul>
+                                                <p>
+                                                <li>M. Baumann (2013). <a href ="http://repository.tudelft.nl/islandora/object/uuid%3A242e3440-535a-4143-8036-5af5495d60bd?collection=education">Nonlinear Model Order Reduction using POD/DEIM for Optimal Control of Burgers' Equation</a>. <i>MSc Thesis, Delft  University of Technology</i>. (<a href ="projects/Master/abstract.pdf">abstract</a>, <a href ="projects/Master/MSc_ManuelBaumann.pdf">report</a>, <a href ="projects/Master/presentation.pdf">slides</a>)</li>
+                                                </p>
+                                               
+                                                </ul>
+        
+                    
+                     <ul>
+                    <p>
+                    <li>M. Baumann (2011). Modelling and Simulation of Dispersions in Turbulent Flows. <i>BSc Thesis, Technical University of Berlin</i>. (<a href="projects/Mathe_BA/abstract.pdf">abstract</a>, <a href="projects/Mathe_BA/matheba.pdf">report</a>, <a href="projects/Mathe_BA/diesMathMA.pdf">slides</a>)</li>
+                    </p>
+                    </ul>
+                    
+                    <ul>
+                                                <p>
+                                                <li>M. Baumann and P. Buran (2011). Numerical Solution of the Vorticity Transport Equation on Nvidia GPUs. <i>BSc Thesis, Technical University of Berlin</i>. (<a href="projects/PI_BA/abstractPI.pdf">abstract</a>, <a href="projects/PI_BA/piBA.pdf">report</a>, <a href="projects/PI_BA/slides_seminar.pdf">slides</a>)</li>
+                                                </p>
+                                                </ul>
+                    
+                    <br>
+					
+					<!--<h4>Master thesis</h4>
+					<ul>
+					<p></p>
+					<li>We currently offer the possibility of a <a href="http://ta.twi.tudelft.nl/nw/users/vuik/inv_problem.pdf">master thesis</a> in the framework of my PhD project.</li>
+					<p></p>
+					</ul>
+					<h4></h4>-->
+ 					</section>  
+				</div> 
+
+				<div class="span3 hidden-tablet hidden-phone">
+<a class="twitter-timeline"  href="https://twitter.com/TeXtip"  data-widget-id="353116923103436800">Tweets von @TeXtip</a>
+<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+					
+					<!--<h2>Daily Tips</h2>
+					<div class="tweet-outer">
+						<h4>for working with <a href="http://www.latex-project.org/">LaTeX</a></h4>
+						<div class="tweet"></div>-->
+					</div>
+				</div> 
+			</div> 
+		</div>
+        <!-- Le javascript
+        ================================================== -->
+        <!-- Placed at the end of the document so the pages load faster -->
+        <script src="starter-template-Dateien/bootstrap-transition.js"></script>
+        <script src="starter-template-Dateien/bootstrap-alert.js"></script>
+        <script src="starter-template-Dateien/bootstrap-modal.js"></script>
+        <script src="starter-template-Dateien/bootstrap-dropdown.js"></script>
+        <script src="starter-template-Dateien/bootstrap-scrollspy.js"></script>
+        <script src="starter-template-Dateien/bootstrap-tab.js"></script>
+        <script src="starter-template-Dateien/bootstrap-tooltip.js"></script>
+        <script src="starter-template-Dateien/bootstrap-popover.js"></script>
+        <script src="starter-template-Dateien/bootstrap-button.js"></script>
+        <script src="starter-template-Dateien/bootstrap-collapse.js"></script>
+        <script src="starter-template-Dateien/bootstrap-carousel.js"></script>
+        <script src="starter-template-Dateien/bootstrap-typeahead.js"></script>
+
+        </body></html>
