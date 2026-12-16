@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+		<meta charset="utf-8">
+		<title>Personal Homepage of Manuel Baumann</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="">
+		<meta name="author" content="">
+		<link href="starter-template-Dateien/bootstrap.css" rel="stylesheet">
+		<link href="starter-template-Dateien/sidebar.css" rel="stylesheet">
+		<link href="starter-template-Dateien/bootstrap-responsive.css" rel="stylesheet">
+
+		<!-- Le HTML5 shim, for IE6-8 support of HTML5 elements -->
+		<!--[if lt IE 9]>
+		<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+		<![endif]-->
+
+		<!-- Le fav and touch icons -->
+		<!--    <link rel="shortcut icon" href="http://twitter.github.com/bootstrap/assets/ico/favicon.ico">
+		<link rel="apple-touch-icon-precomposed" sizes="144x144" href="http://twitter.github.com/bootstrap/assets/ico/apple-touch-icon-144-precomposed.png">
+		<link rel="apple-touch-icon-precomposed" sizes="114x114" href="http://twitter.github.com/bootstrap/assets/ico/apple-touch-icon-114-precomposed.png">
+		<link rel="apple-touch-icon-precomposed" sizes="72x72" href="http://twitter.github.com/bootstrap/assets/ico/apple-touch-icon-72-precomposed.png">
+		<link rel="apple-touch-icon-precomposed" href="http://twitter.github.com/bootstrap/assets/ico/apple-touch-icon-57-precomposed.png">-->
+		<script language="javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js" type="text/javascript"></script>
+		<script language="javascript" src="js/jquery.tweet.js" type="text/javascript"></script> 
+		<script type='text/javascript'>
+			jQuery(function($){
+					$(".tweet").tweet({
+username: "ManuelMBaumann",
+join_text: "auto",
+avatar_size: 32,
+count: 5,
+auto_join_text_default: " ",
+auto_join_text_ed: " ",
+auto_join_text_ing: " ",
+auto_join_text_reply: " ",
+auto_join_text_url: " ",
+loading_text: "loading tweets..."
+});
+					});
+</script>
+<script type="text/javascript">
+	$(window).scroll(function(){
+			var saraj = document.getElementById('schottland').clientHeight; 
+			//console.log(saraj)
+			$("#theFixed").css("top",Math.max(0,saraj-$(this).scrollTop()));
+			});
+</script>
+<script type="text/javascript">
+	$(window).ready(function() {
+			window.scrollBy(0,1); 
+			window.scrollBy(0,-1); 
+			});
+</script>
+<link href="css/jquery.tweet.css" media="all" rel="stylesheet" type="text/css"/> 
+<link href="css/style.css" media="all" rel="stylesheet" type="text/css"/> 
+	</head>
+
+	<body data-spy="scroll" data-target="#sidenav" onLoad="window.scroll(0, 200)">
+		<div class="navbar navbar-inverse navbar-fixed-top">
+			<div class="navbar-inner">
+				<div class="container">
+					<a class="btn btn-navbar collapsed" data-toggle="collapse" data-target=".nav-collapse">
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</a>
+					<span class="brand">Manuel Baumann</span>
+					<div style="height: 0px;" class="nav-collapse collapse">
+						<ul class="nav">
+							<li class="active"><a href="index.html">Home</a></li>
+							<li><a href="phd.html">Publications</a></li>
+							<li><a href="conf.html">Conferences</a></li>
+							<li><a href="student.html">PhD project</a></li>
+							<li><a href="things.html">Misc</a></li>
+						</ul>
+					</div><!--/.nav-collapse -->
+				</div>
+			</div>
+		</div>
+		<div class="row-fluid">
+			<div class="span12 hidden-phone">
+				<img id="schottland" src="img/background1.jpg" width=100% border="0">
+			</div> 
+			<!-- Docs nav
+			================================================== -->
+			<div class="row-fluid">
+				<div class="span2">
+					<div id="sidenav" class="bs-docs-sidebar hidden-tablet hidden-phone">
+						<ul id="theFixed" style="position: fixed;" class="nav nav-list bs-docs-sidenav">
+							<li class="active"><a href="#position"><i class="icon-chevron-right"></i>Position</a></li>
+							<li><a href="#research"><i class="icon-chevron-right"></i>Research</a></li>
+							<li><a href="#cv"><i class="icon-chevron-right"></i>CV</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="span7">
+					<section id="position">
+					<h2>Manuel Baumann, PhD</h2>
+<!-- 					<p> </p> -->
+					<div class="row-fluid">
+						<div class="span8">
+							<div class="row-fluid">
+								<div class="span4">
+<!-- 									<a href="http://www.mpi-magdeburg.mpg.de/2966765/SES"><img src="img/logo_mps.png" class="img-polaroid maxw-80" width='120' height='120'></a> -->
+<!--									<a href="https://www.philips.com/a-w/research/locations/hamburg.html"><img src="img/philips_rd.jpeg" class="img-polaroid maxw-80" width='210' height='120'></a>-->
+									<a href="https://www.3ds.com/products-services/simulia/products/cst-studio-suite/"><img src="img/3ds-front-mmb.png" class="img-polaroid maxw-80" width='210' height='120'></a>
+								</div>
+								<div class="span7">
+									<p align="justify">I am an R&amp;D research engineer for the numerical simulation of electromagnetics at <a href="https://www.3ds.com/products-services/simulia/products/cst-studio-suite/">Dassault Syst&egrave;mes</a>. Before joining the industry, I was a researcher at <a href="https://www.philips.com/a-w/research/locations/hamburg.html">Philips Research</a> in Hamburg and a PostDoc in the <a href="https://www.mpi-magdeburg.mpg.de/de/ses">Simulation of Energy Systems</a> group at the Max Planck Institute in Magdeburg. In 2018, I graduated with a <a href="https://repository.tudelft.nl/islandora/object/uuid:b1024bc5-46ad-450e-a3d3-090a166a67a7?collection=research">PhD in Applied Mathematics</a> from Delft University of Technology. My research focus is numerical linear algebra, computational imaging and model-order reduction.</p> 
+								</div>
+							</div>
+							<h4>Contact</h4> 
+							<address>
+								<strong>Dassault Syst&egrave;mes Deutschland GmbH</strong><br>
+								SIMULIA R&amp;D, Team Matrixcalc<br>
+								Bad Nauheimer Strasse 19, 64289 Darmstadt, Germany<br>
+								Room: ALS3-GF-0.07 <br>
+								<abbr title="Phone">P:</abbr> +49 615 / 1730 3543
+								<strong>
+									<br>
+									Secretary
+									<br>
+								</strong>
+								<abbr title="Phone">P:</abbr> +49 615 / 1730-0 (<a href="mailto:manuelmbaumannATgmail.com">tba</a>)
+							</address>
+							<address>
+								<strong>Email</strong><br>
+								<a href="mailto:manuel.baumannAT3ds.com">manuel.baumann<i class="icon-off"></i>3ds.com</a>
+							</address>
+						</div> 
+						<div class="span4">
+							<a href="img/manu-cv-neu.jpg"><img src="img/manu-cv-neu.jpg" class="img-polaroid maxw-280"></a>
+						</div> 
+					</div> 
+					</section>
+
+                    <!-- <center> <blink><font color="red">!!! Public PhD defense on January 10th, 2018 @ TU Delft !!! </font> </blink></center>--> 
+
+					<section id="research">
+					<h2>Research interests</h2>
+					<p align="justify">From my point of view, the field <i>Numerical Analysis</i> is best described as the connecting scientific discipline between theoretical considerations of physical phenomena which arise in engineering science and their numerical solution on state-of-the-art hardware. In more detail, my scientific interest includes mostly partial differential equations and their fast numerical solution after discretization. This typically leads to large sparse linear systems of equations. The fast numerical solution of large-scale linear systems with iterative methods is a key problem in numerical linear algebra. During the last years, the following fields have been the focus of my scientific interest:</p>
+
+                    <div class="row-fluid">
+                        <div class="span8">
+                    <ul>
+							<p></p>
+                            <li>Krylov subspace methods for shifted linear systems<br> <a href = "http://epubs.siam.org/doi/abs/10.1137/140979927">[SISC paper]</a>, <a href="https://www.sciencedirect.com/science/article/pii/S1877750317310852?via%3Dihub">[JOCS paper]</a>, <a href="http://www.sciencedirect.com/science/article/pii/S1877050917306294">[iccs17]</a>, [<a href="https://doi.org/10.1016/j.apnum.2018.08.020
+">APNUM paper</a> &amp; <a href="https://manuelmbaumann.github.io/optimal-tau/">applet</a>]</li>
+                            <p></p>
+                            <li>Preconditioning techniques and elastic wave equation <br> <a href="https://link.springer.com/article/10.1007/s10596-017-9667-7">[CompGeo paper]</a>, <a href="http://www.earthdoc.org/publication/publicationdetails/?publication=85909">[EAGE16 proceedings]</a></li>
+                            <p></p>
+                            <li>Model-order reduction and PDE-constrained optimization <br> <a href="https://epubs.siam.org/doi/abs/10.1137/17M1135281">[SISC paper]</a>, <a href="http://link.springer.com/chapter/10.1007/978-3-319-15260-8_21">[VM60 chapter]</a>, <a href="http://repository.tudelft.nl/islandora/object/uuid%3A242e3440-535a-4143-8036-5af5495d60bd?collection=education">[MSc thesis]</a> </li>
+                            <p></p>
+                            <li>High performance computing with MPI and CUDA <br> <a href="projects/PI_BA/piBA.pdf">[BSc thesis]</a></li>
+							<p></p>
+						</ul>
+                    </div>
+                                      <div class="span4"> 
+
+                        <a href="http://www.digitaalproefschrift.nl/ebooks/manuel_baumann/mobile/index.html#p=1"> <img src="projects/phd-front-final.png" alt="Thesis cover" width="170"> </a>
+                                      </div>                                                 
+                                                         </div> 
+
+					</section>
+					<section id="cv">
+<!-- 					<h2><a href="projects/CV_engl.pdf">Curriculum Vitae</a></h2> -->
+<h2>Curriculum Vitae <a href="projects/Resume-Manuel-Baumann.pdf"><small>[cv.pdf]</small></a></h2> 
+					<div class="row-fluid">
+						<div class="span2">
+							<h4>Work </h4> 	
+						</div>
+						<div class="span10">
+                            <div class="row-fluid">
+								<div class="span3">
+									<p><b>Jan 20 &#8210;  ongoing</b> </p> 	
+								</div>
+								<div class="span9">
+									<p>Research Scientist at <a href = "https://www.philips.com/a-w/research/locations/hamburg.html">Philips Research</a>
+									<br>&#187; Co-workers: Mariya Doneva, Randy Duensing, and many others :)</p>
+								</div>
+							</div>
+                            <div class="row-fluid">
+								<div class="span3">
+									<p><b>Apr 18 &#8210;  Nov 19</b> </p> 	
+								</div>
+								<div class="span9">
+									<p>Postdoctoral researcher at <a href = "http://www.mpi-magdeburg.mpg.de/2966665/SES">Max Planck Institute for Dynamics of Complex Technical Systems</a>
+									<br>&#187; Supervision: Sara Grundel and Peter Benner</p>
+								</div>
+							</div>
+							<div class="row-fluid">
+								<div class="span3">
+									<p><b>Jul 13 &#8210;  Jan 18</b> </p> 	
+								</div>
+								<div class="span9">
+									<p>PhD researcher at TU Delft, department of <a href = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/applied-mathematics/numerical-analysis/">Numerical Analysis</a>
+									<br>&#187; Supervision: Kees Vuik, Martin van Gijzen (at TU Delft); Ren&eacute;-&Eacute;douard Plessix (at Shell)</p>
+								</div>
+							</div>
+							<div class="row-fluid">
+								<div class="span3">
+									<p><b>Oct 09 &#8210; Aug 11</b> </p> 	
+								</div>
+								<div class="span9">
+									<p>Student research assistant at the working group <a href = "http://www.math.tu-berlin.de/arbeitsgruppen/ag_modnumdiff/ueber_uns/parameter/en/">Modelling, Numerics and Differential Equations</a> at TU Berlin: <a href = "http://www3.math.tu-berlin.de/numerik/NumMat/DFGProjekte/Drocon/">Simulation and control of fluid/fluid dispersions</a>
+									<br>&#187; Supervision: Volker Mehrmann and Jan Heiland</p>
+								</div>
+							</div>
+							<div class="row-fluid">
+								<div class="span3">
+									<p><b>Jun 09 &#8210; Sep 09</b> </p> 	
+								</div>
+								<div class="span9">
+									<p>Internship at DLR Braunschweig, <a href = "https://www.dlr.de/as/en/desktopdefault.aspx/tabid-4083/6455_read-9239/">CASE Department</a>: Coupled flow-structure simulations using MPI
+									<br>&#187; Supervision: Norbert Kroll</p>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="row-fluid">
+						<div class="span2">
+							<h4>Education </h4> 	
+						</div>
+						<div class="span10">
+							<div class="row-fluid">
+								<div class="span3">
+									<p><b>Aug 11 &#8210; Jun 13</b> </p> 	
+								</div>
+								<div class="span9">
+									<p> Double master's degree <i> cum laude </i> from <a href = "https://www.kth.se/en/studies/master/cosse/master-s-programme-in-computer-simulations-for-science-and-engineering-1.44243"> KTH Stockholm</a> (Scientific Computing) and <a href = "https://www.kth.se/en/studies/master/cosse/master-s-programme-in-computer-simulations-for-science-and-engineering-1.44243" > TU Delft</a> (Applied Mathematics)
+									<br>&#187; Supervision: Marielba Rojas and Martin van Gijzen</p>
+								</div>
+							</div>
+							<div class="row-fluid">
+								<div class="span3">
+									<p><b>Oct 08 &#8210; Aug 11</b> </p> 	
+								</div>
+								<div class="span9">
+									<p> Bachelor's degree in <a href = "http://www.math.tu-berlin.de/menue/home/parameter/en/"> Mathematics</a> from <a href = "http://www.tu-berlin.de/menue/home/parameter/en/"> TU Berlin</a> 
+									<br>&#187; Supervision: Volker Mehrmann</p>
+								</div>
+							</div>
+							<div class="row-fluid">
+								<div class="span3">
+									<p><b>Oct 07 &#8210; Mar 11</b> </p> 	
+								</div>
+								<div class="span9">
+									<p> Bachelor's degree in <a href = "http://www.vm.tu-berlin.de/pi/"> Scientific Engineering</a> from <a href = "http://www.tu-berlin.de/menue/home/parameter/en/"> TU Berlin</a>
+									<br>&#187; Supervision: G&uuml;nter B&auml;rwolff and J&ouml;rn Sesterhenn</p><br>
+								</div>
+							</div>
+							<div class="row-fluid">
+								<div class="span2">
+									<p><b>Languages</b> </p> 	
+								</div>
+								<div class="span5">
+									<p>German:  mother tongue</p>
+									<p>English: business fluent </p>
+									<p>French:  fluent </p>
+									<p>Dutch:   learning </p>
+								</div>
+							</div>
+							<div class="row-fluid">
+								<div class="span2">
+									<p><b>Coding</b> </p> 	
+								</div>
+								<div class="span5">
+									<p>Python, Matlab, C++</p>
+									<p>Parallel Programming with <a href = "http://de.wikipedia.org/wiki/Message_Passing_Interface"> MPI</a> and <a href = "http://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#introduction"> CUDA</a></p>
+								</div>
+							</div>
+						</div>
+					</div>
+					</section> 
+				
+				</div> 
+				<div class="span3 hidden-tablet hidden-phone">
+			
+            <a class="twitter-timeline"  href="https://twitter.com/ManuelMBaumann" data-tweet-limit="4" data-widget-id="353116553660739585">Tweets von @ManuelMBaumann </a>
+                        <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+<!--
+°^
+                             <a class="twitter-timeline"  href="https://twitter.com/ManuelMBaumann"  data-widget-id="353116553660739585">Tweets von @ManuelMBaumann</a>
+<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+-->
+				</div>
+				<!--<div class="span3 hidden-tablet hidden-phone">
+					<h2>News</h2>
+					<div class="tweet-outer">
+						<h4>Follow me on Twitter!</h4>
+						<h5><a href="https://twitter.com/ManuelMBaumann">@ManuelMBaumann</a></h5>
+						<div class="tweet"></div>
+					</div>
+				</div> -->
+			</div> 
+		</div>
+		<!-- Le javascript
+		================================================== -->
+		<!-- Placed at the end of the document so the pages load faster -->
+		<script src="starter-template-Dateien/bootstrap-transition.js"></script>
+		<script src="starter-template-Dateien/bootstrap-alert.js"></script>
+		<script src="starter-template-Dateien/bootstrap-modal.js"></script>
+		<script src="starter-template-Dateien/bootstrap-dropdown.js"></script>
+		<script src="starter-template-Dateien/bootstrap-scrollspy.js"></script>
+		<script src="starter-template-Dateien/bootstrap-tab.js"></script>
+		<script src="starter-template-Dateien/bootstrap-tooltip.js"></script>
+		<script src="starter-template-Dateien/bootstrap-popover.js"></script>
+		<script src="starter-template-Dateien/bootstrap-button.js"></script>
+		<script src="starter-template-Dateien/bootstrap-collapse.js"></script>
+		<script src="starter-template-Dateien/bootstrap-carousel.js"></script>
+		<script src="starter-template-Dateien/bootstrap-typeahead.js"></script>
+
+</body></html>
