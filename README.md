@@ -1,3 +1,5 @@
-html code of my personal [homepage].
+# Academic Website
 
-[homepage]: http://www.manuelbaumann.de
+html code of my previous academic homepage (2014-2020).
+
+New location: http://www.manuelbaumann.de
